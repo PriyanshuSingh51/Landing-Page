@@ -1,0 +1,92 @@
+/* General Body */
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* Destination card images same height */
+.destination-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Smooth card shadow */
+.destination-card, .testimonial-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.destination-card:hover, .testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Testimonials */
+.testimonial-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 3px solid #ffc107;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #0d6efd;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+#contact a {
+    color: #ffc107;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px){
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    #contact h2 {
+        font-size: 2rem;
+    }
+}
